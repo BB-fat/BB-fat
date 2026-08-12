@@ -1,15 +1,15 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3B82F6&width=520&lines=Hi+%F0%9F%91%8B%2C+I'm+BB-fat;Tech+Staff+%40+Moonshot+AI;Rust+%7C+Agent+Tooling+%7C+macOS+%26+iOS" alt="Dynamic Header" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3B82F6&width=520&lines=Hi+%F0%9F%91%8B%2C+I'm+BB-fat;Tech+Staff+%40+Moonshot+AI;Rust+%7C+TypeScript+%7C+macOS+%26+iOS" alt="Dynamic Header" />
 </div>
 
 ---
 
 ### 👋 About Me
 
-🌙 Tech Staff at **Moonshot AI（月之暗面）** — building agentic coding tools and the **Kimi Code** CLI ecosystem, making agents do real work in real environments.
-Previously full-stack front-end engineer at **Tencent WeChat**.
+🌙 Tech Staff at **Moonshot AI（月之暗面）**.
+Before that, full-stack front-end engineer at **Tencent WeChat**.
 
-Rust 爱好者，热衷开发者工具与自动化。Currently exploring how coding agents interact with real browsers and real work.
+喜欢 Rust、开发者工具和自动化，业余写点让自己生活更方便的小东西。
 
 ---
 
@@ -17,7 +17,7 @@ Rust 爱好者，热衷开发者工具与自动化。Currently exploring how cod
 
 | Company | Role |
 |---|---|
-| 🌙 **Moonshot AI（月之暗面）** | Tech Staff — AI 编程工具 / Agent 基础设施 |
+| 🌙 **Moonshot AI（月之暗面）** | Tech Staff |
 | 💬 **Tencent WeChat（腾讯微信）** | Full-stack Front-end Engineer |
 
 ---
@@ -33,30 +33,23 @@ Rust 爱好者，热衷开发者工具与自动化。Currently exploring how cod
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Projects
 
-#### [browser-use-rs](https://github.com/BB-fat/browser-use-rs)
-![GitHub stars](https://img.shields.io/github/stars/BB-fat/browser-use-rs?color=3B82F6&logo=github)
-A Rust library for browser automation via Chrome DevTools Protocol, with built-in AI integration through MCP.
-
-#### [InvoiceSpider](https://github.com/BB-fat/InvoiceSpider)
-![GitHub stars](https://img.shields.io/github/stars/BB-fat/InvoiceSpider?color=3B82F6&logo=github)
-国家税务总局增值税发票查验平台 · 自动化发票查验（128⭐）
-
-#### [mdquery-rs](https://github.com/BB-fat/mdquery-rs) · [mac-metadata-query](https://github.com/BB-fat/mac-metadata-query)
-![Crates.io](https://img.shields.io/crates/v/mdquery-rs?color=3178C6&logo=rust)
-macOS Spotlight 搜索的 Rust 绑定与 Node 原生模块。
-
-#### Open Source Contributions
-Regular contributor to **[Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)** — mobile device emulation (`bsk emulate`), Kimi Code harness support, daemon auto-update, screenshot overlay exclusion, and more.
+#### [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)
+![GitHub stars](https://img.shields.io/github/stars/Tencent/BrowserSkill?color=3B82F6&logo=github)
+Contributor — 让 AI agent 使用你真实登录态的浏览器：CLI + 浏览器扩展的跨端自动化。
 
 ---
 
 ### 📊 Development Activity
 
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BB-fat&theme=vue" width="98%" />
+</div>
 <div align="center" style="display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap;">
-  <img src="https://github-readme-stats.vercel.app/api?username=BB-fat&show_icons=true&hide_border=true&theme=vue&title_color=3B82F6&icon_color=3B82F6&text_color=2F2F2F&hide=issues&card_width=400" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BB-fat&layout=compact&hide_border=true&theme=vue&title_color=3B82F6&text_color=2F2F2F&card_width=400" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BB-fat&theme=vue" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BB-fat&theme=vue" width="32%" />
+  <img src="https://streak-stats.demolab.com?user=BB-fat&theme=vue&hide_border=true" width="32%" />
 </div>
 
 ---
