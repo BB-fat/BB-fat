@@ -43,6 +43,10 @@ Contributor — 让 AI agent 使用你真实登录态的浏览器：CLI + 浏览
 ![GitHub stars](https://img.shields.io/github/stars/BB-fat/icloud-cli?color=3B82F6&logo=github)
 用 Rust 写的 iCloud 命令行工具，让 AI 助手读写日历、查联系人和邮件。
 
+#### [MotionHarness](https://github.com/MotionHarness/motionharness)
+![GitHub stars](https://img.shields.io/github/stars/MotionHarness/motionharness?color=3B82F6&logo=github)
+和 AI 一起创作、预览和微调动效的开源工作台。
+
 ---
 
 ### 📊 Development Activity
@@ -51,9 +55,8 @@ Contributor — 让 AI agent 使用你真实登录态的浏览器：CLI + 浏览
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BB-fat&theme=vue" width="98%" />
 </div>
 <div align="center" style="display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap;">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BB-fat&theme=vue" width="32%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BB-fat&theme=vue" width="32%" />
-  <img src="https://streak-stats.demolab.com?user=BB-fat&theme=vue&hide_border=true" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BB-fat&theme=vue" width="48%" />
+  <img src="https://streak-stats.demolab.com?user=BB-fat&theme=vue&hide_border=true" width="48%" />
 </div>
 
 ---
