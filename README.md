@@ -1,59 +1,22 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3B82F6&width=520&lines=Hi+%F0%9F%91%8B%2C+I'm+BB-fat;Tech+Staff+%40+Moonshot+AI;Rust+%7C+TypeScript+%7C+macOS+%26+iOS" alt="Dynamic Header" />
-</div>
+# 你好，我是 BB-fat 👋
 
----
+我在 Moonshot AI（月之暗面）担任 Tech Staff，之前在腾讯微信做全栈前端开发。
 
-### 👋 About Me
+我喜欢用 Rust 给日常软件写接口。最早给 Node.js 写过调用 macOS Spotlight 的模块，后来又给 Rust 写了一版。最近做的 `icloud-cli` 也出于类似的兴趣：让 AI 助手能查日历、找联系人，再把约好的事写回日历。
 
-🌙 Tech Staff at **Moonshot AI（月之暗面）**.
-Before that, full-stack front-end engineer at **Tencent WeChat**.
+## 我做的工具
 
-喜欢 Rust、开发者工具和自动化，业余写点让自己生活更方便的小东西。
+| 项目 | 能用它做什么 |
+| --- | --- |
+| [icloud-cli](https://github.com/BB-fat/icloud-cli) | 从命令行读写 iCloud 日历、查询通讯录和邮件。默认输出 JSON，创建日程前可以先预览。 |
+| [browser-use-rs](https://github.com/BB-fat/browser-use-rs) | 在 Rust 里通过 Chrome DevTools Protocol 操作浏览器，也可以启动内置的 MCP 服务，让 AI 助手操作页面。 |
+| [mdquery-rs](https://github.com/BB-fat/mdquery-rs) | 在 Rust 程序里直接查询 Spotlight，比如按文件类型和修改时间找出 Mac 上最近改过的 PDF。 |
 
----
+## 近期的开源贡献
 
-### 🏢 Experience
+- **[MotionHarness](https://github.com/MotionHarness/motionharness)** 是一个和 AI 一起做动态图形的工作台。我给 Studio 加了自定义域名和反向代理支持，方便从自己的域名打开工作台。[相关 PR](https://github.com/MotionHarness/motionharness/pull/40)
+- **[Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)** 让 AI 助手使用已经登录的浏览器。我加了 `--no-focus`，让助手打开窗口时不抢焦点，也给截图加了备用方式。[窗口行为](https://github.com/Tencent/BrowserSkill/pull/87) · [截图改动](https://github.com/Tencent/BrowserSkill/pull/83)
 
-| Company | Role |
-|---|---|
-| 🌙 **Moonshot AI（月之暗面）** | Tech Staff |
-| 💬 **Tencent WeChat（腾讯微信）** | Full-stack Front-end Engineer |
+工具之外，我还做了个小游戏。对面可能是二舅妈，也可能是大学同学，你得靠聊天猜出对方是谁。[认亲大侦探](https://github.com/BB-fat/who-is-who)
 
----
-
-### 🛠️ Tech Stack
-
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?logo=tauri&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white)
-
----
-
-### 🚀 Projects
-
-#### [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)
-![GitHub stars](https://img.shields.io/github/stars/Tencent/BrowserSkill?color=3B82F6&logo=github)
-Contributor — 让 AI agent 使用你真实登录态的浏览器：CLI + 浏览器扩展的跨端自动化。
-
----
-
-### 📊 Development Activity
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BB-fat&theme=vue" width="98%" />
-</div>
-<div align="center" style="display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap;">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BB-fat&theme=vue" width="32%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BB-fat&theme=vue" width="32%" />
-  <img src="https://streak-stats.demolab.com?user=BB-fat&theme=vue&hide_border=true" width="32%" />
-</div>
-
----
-
-### 📫 Contact Me
-
-[![Email](https://img.shields.io/badge/Email-555555?logo=minutemailer&logoColor=3B82F6)](mailto:bbfat3047@qq.com)
+可以通过邮件找到我：[bbfat3047@qq.com](mailto:bbfat3047@qq.com)。
